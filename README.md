@@ -26,8 +26,8 @@ The raw IG output from RoBERTa sub-word tokens goes through several steps to bec
 ## Installation
 
 ```bash
-git clone https://github.com/ali-abbi/agency-ig.git
-cd agency-ig
+git clone https://github.com/aghababaeiali/sociomark-xai.git
+cd sociomark-xai
 pip install -e .
 python -m spacy download en_core_web_sm
 ```
@@ -49,13 +49,6 @@ df = ai.extract_ig(sentences)
 for _, row in df.iterrows():
     html = render_ig(row["text"], row["agency"], row["tokens"], row["attributions"])
     display(HTML(html))
-```
-
-For LaTeX output:
-
-```python
-tex = render_ig(row["text"], row["agency"], row["tokens"], row["attributions"], fmt="latex")
-print(tex)
 ```
 
 ## Repository structure

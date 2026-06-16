@@ -36,7 +36,7 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/ali-abbi/agency-ig"
+Repository = "https://github.com/aghababaeiali/sociomark-xai"
 
 [tool.setuptools.packages.find]
 include = ["agency_ig*"]
