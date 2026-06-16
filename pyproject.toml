@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agency-ig"
+version = "2.0.0"
+description = "Integrated Gradients explainability for sociopsychological semantic markers"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "Ali Aghababaei", email = "ali.aghababaei96@gmail.com"},
+]
+keywords = [
+    "explainability", "integrated-gradients", "NLP", "agency",
+    "BERTAgent", "sociopsychological-markers", "XAI",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "captum>=0.7.0",
+    "ftfy>=6.0",
+    "matplotlib>=3.5",
+    "numpy>=1.22",
+    "pandas>=1.4",
+    "spacy>=3.5",
+    "torch>=1.13",
+    "tqdm>=4.60",
+    "transformers>=4.25",
+]
+
+[project.urls]
+Repository = "https://github.com/ali-abbi/agency-ig"
+
+[tool.setuptools.packages.find]
+include = ["agency_ig*"]

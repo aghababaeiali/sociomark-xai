@@ -1,0 +1,9 @@
+captum>=0.7.0
+ftfy>=6.0
+matplotlib>=3.5
+numpy>=1.22
+pandas>=1.4
+spacy>=3.5
+torch>=1.13
+tqdm>=4.60
+transformers>=4.25
